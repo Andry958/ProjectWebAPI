@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ReservationService", "ReservationService.csproj", "{B353314C-4289-4484-96D8-3F5E26C2855B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataAccess", "..\qq\DataAccess\DataAccess.csproj", "{3D8CC112-C94C-4EF6-8609-C13EC9215D45}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B353314C-4289-4484-96D8-3F5E26C2855B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B353314C-4289-4484-96D8-3F5E26C2855B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B353314C-4289-4484-96D8-3F5E26C2855B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B353314C-4289-4484-96D8-3F5E26C2855B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3D8CC112-C94C-4EF6-8609-C13EC9215D45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D8CC112-C94C-4EF6-8609-C13EC9215D45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D8CC112-C94C-4EF6-8609-C13EC9215D45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D8CC112-C94C-4EF6-8609-C13EC9215D45}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8E7DF93C-13CD-44AB-8783-B906EE5BC1E5}
+	EndGlobalSection
+EndGlobal
